@@ -3,7 +3,7 @@
    app.js - Login, sesiones y productos de Platanitos
    ===================================================== */
 
-const API_URL = "http://192.168.0.13:3000";
+const API_URL = "http://10.0.0.61:3000";
 
 const $ = id => document.getElementById(id);
 
