@@ -1,0 +1,49 @@
+
+<?xml version='1.0' encoding='utf-8'?>
+
+<widget
+    id="org.apache.cordova.hellocordova"
+    version="1.0.0"
+    xmlns="http://www.w3.org/ns/widgets"
+    xmlns:cdv="http://cordova.apache.org/ns/1.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <name>Platanitos</name>
+
+    <description>
+        Aplicacion movil para la gestion de productos,
+        fotografias y geolocalizacion de Platanitos.
+    </description>
+
+    <author email="dev@cordova.apache.org"
+            href="https://cordova.apache.org">
+        Apache Cordova Team
+    </author>
+
+    <content src="index.html" />
+
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+
+    <access origin="http://192.168.0.13:3000" />
+
+    <platform name="android">
+
+        <preference name="MixedContentMode" value="0" />
+
+        <preference name="scheme" value="http" />
+
+        <preference name="hostname" value="localhost" />
+
+        <edit-config
+            file="app/src/main/AndroidManifest.xml"
+            mode="merge"
+            target="/manifest/application">
+
+            <application android:usesCleartextTraffic="true" />
+
+        </edit-config>
+
+    </platform>
+
+</widget>
